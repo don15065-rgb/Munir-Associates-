@@ -146,10 +146,9 @@ home=f'''
     <div class="proof-grid">
       <div class="proof-metric"><div class="proof-value" role="img" aria-label="More than 250 companies represented before the courts"><span class="proof-number" data-count-to="250" aria-hidden="true">250</span><span class="proof-suffix" aria-hidden="true">+</span></div><p>Companies represented<br>before the courts</p></div>
       <div class="proof-metric"><div class="proof-value" role="img" aria-label="More than 1300 client consultations"><span class="proof-number" data-count-to="1300" aria-hidden="true">1,300</span><span class="proof-suffix" aria-hidden="true">+</span></div><p>Client consultations</p></div>
-      <div class="proof-metric"><div class="proof-value" role="img" aria-label="More than 16 years of experience at the bar"><span class="proof-number" data-count-to="16" aria-hidden="true">16</span><span class="proof-suffix" aria-hidden="true">+</span></div><p>Years at the Bar<br>for principal counsel</p></div>
+      <div class="proof-metric"><div class="proof-value" role="img" aria-label="More than 16 years of practice"><span class="proof-number" data-count-to="16" aria-hidden="true">16</span><span class="proof-suffix" aria-hidden="true">+</span></div><p>Years of Practice</p></div>
       <div class="proof-metric"><div class="proof-value" role="img" aria-label="96 percent firm-reported successful case outcomes"><span class="proof-number" data-count-to="96" aria-hidden="true">96</span><span class="proof-suffix" aria-hidden="true">%</span></div><p>Reported successful<br>case outcomes</p></div>
     </div>
-    <p class="proof-footnote">Figures supplied by the firm. The reported case-outcome percentage is not a guarantee or prediction of the result of any individual matter.</p>
   </div>
 </section>
 <section class="section expertise-section" id="practice"><div class="wrap"><div class="section-top"><div><p class="eyebrow">Our expertise</p><h2>Practice <em>Areas</em></h2></div><a class="underlink" href="practice/index.html">View all practices</a></div><div class="services-grid">{homeservices}</div></div></section>
