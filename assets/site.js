@@ -81,7 +81,7 @@
   if (whatsBtn) whatsBtn.addEventListener('click', () => {
     const message = buildMessage(); if (!message) return;
     result.textContent = 'WhatsApp should open with your prepared message. Please review it before sending.';
-    window.open('https://wa.me/923483996102?text=' + encodeURIComponent(message.draft), '_blank', 'noopener,noreferrer');
+    window.open('https://wa.me/923003091375?text=' + encodeURIComponent(message.draft), '_blank', 'noopener,noreferrer');
   });
   if (copyBtn) copyBtn.addEventListener('click', async () => {
     if (!draft) return;

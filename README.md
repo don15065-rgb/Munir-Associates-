@@ -1,4 +1,4 @@
-# Muneer & Associates — Website Rebuild
+# Muneer & Partners — Website Rebuild
 
 A polished, accessible, responsive static law-firm website built from the firm's existing website and Noman Sohail's public professional profile (reviewed 10 November 2026).
 
@@ -42,4 +42,4 @@ After approval, use a dedicated domain such as a firm-owned `.com`/`.pk`, commis
 - Replace the typographic initials on lawyer profile cards with photographs taken in the same professional lighting and crop; this is the single biggest visual improvement still possible with real source material.
 - Buy and verify a domain and firm-address email, then update the `DOMAIN` and `EMAIL` constants in `tools/build_site.py` and rerun the generator.
 - For genuinely direct enquiry submissions, choose a vetted form processing service, update the privacy terms, and add a configured server endpoint. No form endpoint or inbox credentials are invented in this release.
-- Verify the principal lawyer’s name and spellings against bar registration before publishing; the branded spelling is **Muneer & Associates** as supplied.
+- Verify the principal lawyer’s name and spellings against bar registration before publishing; the branded spelling is **Muneer & Partners** as supplied.
